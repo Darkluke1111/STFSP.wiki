@@ -1,4 +1,3 @@
-# Skyrim Shader
 Most of the Shader Settings correspond to Skyrim's BSLightingShaderProperty Settings. If you tweak these settings in SP to your liking, you should be able to just copy those settings over into your final .nif and get a very similar look.
 
 In the Lighting Parameters, you can change the position of the light or enable frontal lighting, which binds the light position to the camera. 
