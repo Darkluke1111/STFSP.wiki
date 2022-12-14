@@ -14,7 +14,7 @@ Github Project for STFSP (Skyrim Tools for Substance Painter), a collection of t
  4.  A python plugin which provides additional texture export options and also converts the exported textures into dds format with the recommended codec
 for each kind of texture.
 
-## Installation and Setup
+## Installation
 
 In the past, I recommended copying all files into the respective default locations so that SP can find them. This is still possible but I found that adding extra asset/plugin folders is faster and also keeps the skyrim stuff separated from the other stuff you might have in your asset/plugin folders. This also makes updating and versioning with git much easier. This is how it works:
 
@@ -26,3 +26,7 @@ In the past, I recommended copying all files into the respective default locatio
 
 3.  Add additional resources that are not provided here if needed
     > This means you most likely want to download resources like environment HDRIs for the shader from the [Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/44400). The HDRIs go into .../assets/environments/
+
+## Project Setup
+To start a new project suited for this toolset open the 'New Project' dialog and select the 'Custom_Skyrim_Shader_Template' template. Using this template will set up everything for you. Select your model and you should be ready to go. You can change the project resolution if you want but I recommend leaving 'Normal Map Format' on 'DirectX' and leaving 'Compute Tangent Space Per Fragment' unchecked since those are the right settings for Skyrim.
+
